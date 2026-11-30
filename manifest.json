@@ -125,6 +125,15 @@
       "run_at": "document_idle",
       "all_frames": true,
       "match_about_blank": true
+    },
+    {
+      "matches": [
+        "https://jp.mercari.com/mypage/listings/sold*"
+      ],
+      "js": [
+        "readers/mercari-sold.js"
+      ],
+      "run_at": "document_idle"
     }
   ],
   "description": "フリマサイトの商品ページから出品情報を読み取り、別サイトの出品フォームへ自動入力する自作拡張機能。",
@@ -150,5 +159,5 @@
     "alarms",
     "scripting"
   ],
-  "version": "0.12.84"
+  "version": "0.12.85"
 }
